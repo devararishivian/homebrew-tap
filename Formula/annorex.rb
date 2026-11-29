@@ -1,15 +1,15 @@
 class Annorex < Formula
   desc "Annotate the output of a coding agent in Rex and send the notes back."
   homepage "https://github.com/devararishivian/annorex"
-  version "0.5.0"
+  version "0.5.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/devararishivian/annorex/releases/download/v0.5.0/annorex-aarch64-apple-darwin.tar.xz"
-      sha256 "43f155e0c77204ebf5c6af8bdcd02d96727698278195c43ab81360baf5950136"
+      url "https://github.com/devararishivian/annorex/releases/download/v0.5.1/annorex-aarch64-apple-darwin.tar.xz"
+      sha256 "d1317894e3df9320269f7bd655599c66910607da35d32369722c0f5e3e45a119"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/devararishivian/annorex/releases/download/v0.5.0/annorex-x86_64-apple-darwin.tar.xz"
-      sha256 "09fc206f12f660fb1473861b66e4a67b6d7435d4c1d485e6037ef2713c374ba8"
+      url "https://github.com/devararishivian/annorex/releases/download/v0.5.1/annorex-x86_64-apple-darwin.tar.xz"
+      sha256 "32369fda39c88e466ecfd106a1ca0e4fb07bcb11fb405e708e6ad1e66ff67526"
     end
   end
   license "MIT"
