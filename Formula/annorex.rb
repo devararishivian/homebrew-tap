@@ -1,15 +1,15 @@
 class Annorex < Formula
   desc "Annotate coding-agent replies and changed files in a Rex pane, then send the notes back. Antigravity CLI, Claude Code, Codex CLI, OpenCode, Pi, OhMyPi."
   homepage "https://github.com/devararishivian/annorex"
-  version "0.9.0"
+  version "0.9.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/devararishivian/annorex/releases/download/v0.9.0/annorex-aarch64-apple-darwin.tar.xz"
-      sha256 "9ff36006734a11e6c4948661762f7019696f2fd223af6109fa97b400b484c82e"
+      url "https://github.com/devararishivian/annorex/releases/download/v0.9.1/annorex-aarch64-apple-darwin.tar.xz"
+      sha256 "cac3278985a5f373bef2435aba15b1c92293a98154294966ba5ed3f9213793d2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/devararishivian/annorex/releases/download/v0.9.0/annorex-x86_64-apple-darwin.tar.xz"
-      sha256 "f8c16c791e7dcf230e1b3e2815e90ab845c7bb4451f851fbc9519859d52412bb"
+      url "https://github.com/devararishivian/annorex/releases/download/v0.9.1/annorex-x86_64-apple-darwin.tar.xz"
+      sha256 "52b0f39a6e1ee08175e7ebf3d4c37ecc6014777265dd27cc7ca57730f8350faf"
     end
   end
   license "MIT"
